@@ -1,0 +1,38 @@
+{
+  "name": "uk-ev-charging-cost",
+  "version": "1.0.0",
+  "description": "Dependency-free calculator for UK electric car charging and running costs: cost per charge, pence per mile, annual cost and EV vs petrol or diesel. Bring your own rates.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": "./src/index.js",
+  "bin": {
+    "ev-cost": "./bin/ev-cost.js"
+  },
+  "files": [
+    "src",
+    "bin"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.3"
+  },
+  "keywords": [
+    "electric-vehicle",
+    "ev",
+    "charging",
+    "uk",
+    "calculator",
+    "energy"
+  ],
+  "author": "JustWatt (https://justwatt.co.uk)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pumadeer/uk-ev-charging-cost.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pumadeer/uk-ev-charging-cost/issues"
+  }
+}
